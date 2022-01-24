@@ -10,7 +10,7 @@ Cache Aside 是比较常用的缓存策略，读写数据遵循下面的原则�
 - 写数据时，不更新缓存，而是删除缓存中的数据  
 - 读数据时，缓存中没有，就从数据库中读取数据，更新到缓存中去  
 
-![cache-aside](/images/cache-aside.png)
+![cache-aside](images/cache-aside.png)
 
 - 应用场景：  
 适用于读多写少的业务场景，且允许短时间内的数据不一致。  
