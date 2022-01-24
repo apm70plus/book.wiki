@@ -8,7 +8,8 @@
 
 Cache Aside 是比较常用的缓存策略，读写数据遵循下面的原则：
 - 写数据时，不更新缓存，而是删除缓存中的数据  
-- 读数据时，缓存中没有，就从数据库中读取数据，更新到缓存中去
+- 读数据时，缓存中没有，就从数据库中读取数据，更新到缓存中去  
+
 ![cache-aside](images/cache-aside.png)
 
 - 应用场景：  
@@ -18,7 +19,8 @@ Cache Aside 是比较常用的缓存策略，读写数据遵循下面的原则�
 旁路缓存策略，可以大大减少缓存和数据库数据不一致的问题，但是极端情况下，仍然存在数据不一致的可能性。所以建议对缓存设置时效性，保证数据的最终一致性。  
 如果对一致性有严格的要求，可以考虑加分布式锁。  
 
-![cache-aside-lock](images/cache-aside-lock.png)
+![cache-aside](images/cache-aside-lock.png)
+[cache-aside-lock](images/cache-aside-lock.png)
 
 ## Read/Write Through（读写委托）
 在 Cache Aside 模式中，`应用代码` 需要维护两个数据源头：`缓存` 和 `数据库`。  
